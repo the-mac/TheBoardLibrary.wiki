@@ -1,5 +1,17 @@
-Welcome to the TheBoardLibrary FAQ!
+Welcome to TheBoardLibrary FAQ!
 
+# HOW DO I GET STARTED?
+
+To get started with the Board Library, you should know how to (conceptually) make a piece and then add that piece to a board for game play.
+
+The first step to making a Pieces is to download a sample image of an existing Piece. 
+
+## MAKE A PIECE - IMAGE
+There is a sample piece within the Knighted project linked [here](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n_.png). 
+
+Which looks like the following image: ![The Knight](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n_.png)
+
+## MAKE A PIECE - CLASS
 The following is a sample Piece from the Knighted, ChessWars, and United Kingdoms apps:
 
 ```
@@ -52,4 +64,22 @@ public class Knight extends Piece {
 	}
 }
 
+```
+
+## MAKE A PIECE - IN XML (ON THE BOARD)
+The following is a sample of the Piece being used in an Android XML file in the Knighted game:
+
+```
+<us.the.mac.knighted.KnightedBoard
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:board="http://schemas.android.com/apk/res/us.the.mac.knighted"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Knighted" >
+
+    <us.the.mac.knighted.pieces.Knight board:square="d4" board:color="white" />
+    <us.the.mac.knighted.pieces.Knight board:square="f5" board:color="black" />
+
+</us.the.mac.knighted.KnightedBoard>
 ```
