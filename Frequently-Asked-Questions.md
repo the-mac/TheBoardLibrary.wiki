@@ -80,7 +80,7 @@ The following is a sample of the Piece being used in an Android XML file in the 
 
 ### MAKE A PIECE - CREATING MOVE LOGIC
 
-The Piece(s) for your game are typically pretty easy to set to specific move locations as legal squares for that Piece. An example of how the Knight in ChessWars, Knighted and United Kingdoms moves is as follows:
+There are 100+ methods available to customize your application and move logic [within the online javadocs](http://the-mac.us/board/javadoc). When creating your Piece logic, you should consider the available methods within The Board Library. The Piece(s) for your game are typically pretty easy to set specific move locations as legal squares for that Piece. An example of how the Knight in ChessWars, Knighted and United Kingdoms moves is as follows:
 
 ```
 
