@@ -42,31 +42,9 @@ public class Knight extends Piece {
 	
 	@Override
 	public void setUpMoves() {
-		
-		move_1 = validateMove(MOVE_UP_LEFT + MOVE_LEFT);// 6
-		move_2 = validateMove(MOVE_UP_LEFT + MOVE_UP);// 15;
-		move_3 = validateMove(MOVE_UP_RIGHT + MOVE_UP);// 17;
-		move_4 = validateMove(MOVE_UP_RIGHT + MOVE_RIGHT);// 10;
-		move_5 = validateMove(MOVE_DOWN_RIGHT + MOVE_RIGHT);// -6;
-		move_6 = validateMove(MOVE_DOWN_RIGHT + MOVE_DOWN);// -15;
-		move_7 = validateMove(MOVE_DOWN_LEFT + MOVE_DOWN);// -17;
-		move_8 = validateMove(MOVE_DOWN_LEFT + MOVE_LEFT);// -10;
+		move_1 = INVALID_MOVE;// Not ready to move yet
 	}
 	
-	private int validateMove(int move) {
-		
-		int possibleMove = fromCurPos(move);
-		Piece p = getPieceAt(possibleMove);
-		
-		boolean hasPiece = p != null;
-		boolean isOpponent = hasPiece && p.isOpponent(color);
-		
-		if(isOpponent || !hasPiece) 
-			return possibleMove;
-		
-		return INVALID_MOVE;
-	}
-
 	protected String pieceLetter() {
 		return "N";
 	}
@@ -102,9 +80,7 @@ The following is a sample of the Piece being used in an Android XML file in the 
 
 ### MAKE A PIECE - CREATING MOVE LOGIC
 
-The Piece(s) for your game are typically pretty easy to set up because of the required (abstract) methods such as setUpMoves(), firstColor(), and secondColor(); Where you can set specific move locations to be legal squares for that Piece, the first image/drawable for that Piece and the second image/drawable for that Piece respectively.
-
-An example of how the Knight in ChessWars, Knighted and United Kingdoms moves is as follows:
+The Piece(s) for your game are typically pretty easy to set to specific move locations as legal squares for that Piece. An example of how the Knight in ChessWars, Knighted and United Kingdoms moves is as follows:
 
 ```
 
@@ -159,7 +135,6 @@ private int validateMove(int move) {
 
 ```
 
-The Java documentation for the setUpMoves method can be found [here](http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves()), or click/copy the following link: http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
-
 The remaining Piece(s) may have different logic than this depending upon your game, but the concept should still be the same. In some cases the move_# variables may not be enough (for example with a Bishop from Chess), so an ArrayList and the Square.setPossible(boolean possible) method may be a friend when extending moves across the board.
 
+The Java documentation for the Piece.setUpMoves() method can be found [here](http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves()), or click/copy the following link: http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
