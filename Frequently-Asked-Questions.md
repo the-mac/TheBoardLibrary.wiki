@@ -78,9 +78,9 @@ The following is a sample of the Piece being used in an Android XML file in the 
 **After taking the previous steps you may only need to add more Pieces to your game or create the move logic for each one of your pieces.**
 
 
-### MAKE A PIECE - CREATING MOVE LOGIC
+### MAKE A PIECE - USING MOVE LOGIC
 
-There are 100+ methods available to customize your application and move logic [within the online javadocs](http://the-mac.us/board/javadoc). When creating your Piece logic, you should consider the available methods within The Board Library. The Piece(s) for your game are typically pretty easy to set specific move locations as legal squares for that Piece. An example of how the Knight in ChessWars, Knighted and United Kingdoms moves is as follows:
+The Piece(s) for your game are typically pretty easy to set specific move locations as legal squares for that Piece, and an example of how the Knight in ChessWars, Knighted and United Kingdoms moves is below. Although when creating your Piece logic you should consider the available methods within [The Board Library Javadocs] (http://the-mac.us/board/javadoc), because there are 100+ methods available to customize your application and move logic.
 
 ```
 
