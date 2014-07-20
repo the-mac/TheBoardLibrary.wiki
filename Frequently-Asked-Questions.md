@@ -135,6 +135,7 @@ private int validateMove(int move) {
 
 ```
 
+
 The remaining Piece(s) may have different logic than this depending upon your game, but the concept should still be the same. In some cases the move_# variables may not be enough (for example with a Bishop from Chess), so an ArrayList and the Square.setPossible(boolean possible) method may be a friend when extending moves across the board.
 
 The Java documentation for the Piece.setUpMoves() method can be found [here](http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves()), or click/copy the following link: 
