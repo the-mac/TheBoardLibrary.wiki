@@ -1,6 +1,6 @@
 Welcome to the TheBoardLibrary FAQ!
 
-The following is a sample Piece for the Knighted, ChessWars, and United Kingdoms apps:
+The following is a sample Piece from the Knighted, ChessWars, and United Kingdoms apps:
 
 ```
 
