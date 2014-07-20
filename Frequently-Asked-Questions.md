@@ -4,20 +4,18 @@
 
 To get started with the Board Library, you should know how to (conceptually) make a piece and then add that piece to a board for game play.
 
+
 **The first step to making a Piece is to open a sample image of an existing Piece.**
+
 
 ### MAKE A PIECE - IMAGE
 There is a sample piece within the Knighted project linked [here](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n_.png) and another [here](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n__.png). 
 
 Which looks like the following images: ![The White Knight](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n_.png)  ![The Black Knight](https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n__.png)
 
-The links to those images are as follows:
 
-White Knight: https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n_.png
+**The second step is to add your images in your drawable folder and then reference the images in your Piece class’ firstColor() and secondColor() methods.**
 
-Black Knight: https://github.com/cdm2012/TheBoardLibrary/blob/master/Knighted/res/drawable/n__.png
-
-**The second step is to add your images in your drawable folder and then add the images in your Piece class’ firstColor() and secondColor() methods.**
 
 ### MAKE A PIECE - CLASS
 The following is a sample Piece from the Knighted, ChessWars, and United Kingdoms apps:
@@ -73,7 +71,10 @@ public class Knight extends Piece {
 }
 
 ```
+
+
 **The next step to making a Piece is to add your Pieces to the board in XML.**
+
 
 ### MAKE A PIECE - IN XML (ON THE BOARD)
 The following is a sample of the Piece being used in an Android XML file in the Knighted game:
@@ -92,3 +93,4 @@ The following is a sample of the Piece being used in an Android XML file in the 
 
 </us.the.mac.knighted.KnightedBoard>
 ```
+** After taking the previous steps you have made you piece show on the board, and only need to add more Pieces or create you move logic for each one of your pieces.**
