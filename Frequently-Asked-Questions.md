@@ -7,7 +7,7 @@ To get started with the Board Library, you should know how to (conceptually) mak
 
 **The first step to making a Piece is to open a sample image of an existing Piece, and reuse the same size of that Piece for your own custom image.**
 
-**The size of the Piece is `54 in width` and  `138 in height`. If your new Piece is the same size (54 X 138) it will be drawn in the correct position and at the correct height.**
+**The size of the Piece image is `54px in width` and  `138px in height`. If your new Piece is the same size (54 X 138) it will be drawn in the correct position and at the correct height. Some of us have used Gimp to edit the original image, but if you have Photoshop it would edit it just as well.**
 
 
 ### MAKE A PIECE - IMAGE
