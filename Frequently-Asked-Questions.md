@@ -141,22 +141,22 @@ The Java documentation for the Piece.setUpMoves() method can be found [here](htt
 
 http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
 
-## HOW DO I MAKE MORE MOVES (WITHOUT USING move_1 … move_8 AGAIN) ON THE BOARD?
-You can create your own container to hold more moves, such as an List, or ArrayList of Integers.
+## HOW DO I MAKE MORE MOVES?
+If you are looking to make more moves for a piece (WITHOUT USING move_1 … move_8 AGAIN) on the board, you can create your own container to hold more moves, such as a List, and/or ArrayList of Integers.
 
-**For example**
+**For a good example, you can create the following list**
 ```
-List<Integer> possibleMoves = new ArrayList<Integer>();
+List<Integer> customPossibleMoves = new ArrayList<Integer>();
 ```
 You can also manually set up your moves on the board by calling the Piece.setUpLegalSquare method and passing it the position that you would like to be legal for that piece.
 
-**After setting up your custom moves:**
+**Of course, this would be after setting up your custom moves:**
 ```
-Integer move = possibleMoves.get(0);
+Integer move = customPossibleMoves.get(0);
 setUpLegalSquare(move);
 ```
 
-The implementation of Piece.setUpLegalSquare method is below, so if you would like to customize your your own version of it you can:
+The implementation of the Piece.setUpLegalSquare method is below, so if you would like to customize your your own version of it with more restrictions than  just (move < 64 && move > -1) on the board, you can:
 
 ```
 /** This sets up a move position as a legal square to be displayed
