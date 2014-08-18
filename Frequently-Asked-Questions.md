@@ -168,6 +168,8 @@ board.14.07.26.1.jar
 
 ## HOW DO I GET PAST MY EXCEPTION?
 
-**java.lang.IllegalArgumentException: Unknown URI content://us.the.mac.board.content.provider/content/move/update/**
-
-To fix this issue, see issue # 1, here: https://github.com/the-mac/TheBoardLibrary/issues/1
+If your exception is _java.lang.IllegalArgumentException: Unknown URI content://us.the.mac.board.content.provider/content/move/update/_, then it seems that your application needs a provider (or database connection), so all you would do is add the following line to your AndroidManifest.xml file:
+```
+<provider android:name="us.the.mac.board.BoardContent" android:authorities="us.the.mac.board.content.provider"/>
+```
+To view more detail on this issue, see issue # 1, here: https://github.com/the-mac/TheBoardLibrary/issues/1
