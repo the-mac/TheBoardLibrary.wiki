@@ -141,3 +141,27 @@ The remaining Piece(s) may have different logic than this depending upon your ga
 The Java documentation for the Piece.setUpMoves() method can be found [here](http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves()), or click/copy the following link: 
 
 http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
+
+## HOW DO I GET UPDATES?
+
+To get the latest changes from the Board Library, you should pull from the repo () and make sure you only have one jar file in your libs folder.
+
+**For example, if you start with older jar files:**
+```
+board.14.07.19.2.jar	Update 14.07.19.2	29 days ago
+board.14.07.19.2.jar.properties	Update 14.07.19.2.2	29 days ago
+```
+**And then, you pull and end up with a new jar file:**
+
+```
+board.14.07.19.2.jar	Update 14.07.19.2	29 days ago
+board.14.07.19.2.jar.properties	Update 14.07.19.2.2	29 days ago
+board.14.07.26.1.jar	Update 14.07.26.1	22 days ago
+```
+
+**You should remove the old jar file then rename the properties file, and you will end up with the following files:**
+
+```
+board.14.07.26.1.jar.properties
+board.14.07.26.1.jar
+```
