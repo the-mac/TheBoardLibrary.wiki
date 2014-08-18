@@ -135,12 +135,51 @@ private int validateMove(int move) {
 
 ```
 
-
 The remaining Piece(s) may have different logic than this depending upon your game, but the concept should still be the same. In some cases the move_# variables may not be enough (for example with a Bishop from Chess), so an ArrayList and the Square.setPossible(boolean possible) method may be a friend when extending moves across the board.
 
 The Java documentation for the Piece.setUpMoves() method can be found [here](http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves()), or click/copy the following link: 
 
 http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
+
+## HOW DO I MAKE MORE MOVES (WITHOUT USING move_1 … move_8 AGAIN) ON THE BOARD?
+You can create your own container to hold more moves, such as an List, or ArrayList of Integers.
+
+**For example**
+```
+List<Integer> possibleMoves = new ArrayList<Integer>();
+```
+You can also manually set up your moves on the board by calling the Piece.setUpLegalSquare method and passing it the position that you would like to be legal for that piece.
+
+**After setting up your custom moves:**
+```
+Integer move = possibleMoves.get(0);
+setUpLegalSquare(move);
+```
+
+The implementation of Piece.setUpLegalSquare method is below, so if you would like to customize your your own version of it you can:
+
+```
+/** This sets up a move position as a legal square to be displayed
+ * @param move The currently clicked square to check if it is a legal move
+ **/
+protected void setUpLegalSquare(int move) {
+	if(move < 64 && move > -1)
+	{
+		Piece other = getSquareAt(move).piece;
+		getSquareAt(move).setPossible(other == null || other != null && other.color != color);	
+	}
+}
+```
+**As a side note**
+The Piece.setUpLegalSquare is called after the Piece.setUpMoves in normal operation. This all happens in a method called Piece.showMoves, and the implementation is as follows:
+
+```
+protected void showMoves() {
+	setUpMoves();
+	setUpLegalSquares();
+	invalidateSquares();
+}
+```
 
 ## HOW DO I GET UPDATES?
 
