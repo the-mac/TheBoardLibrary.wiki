@@ -144,7 +144,7 @@ http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
 
 ## HOW DO I GET UPDATES?
 
-To get the latest changes from the Board Library, you should pull from the repo () and make sure you only have one jar file in your libs folder.
+To get the latest changes from the Board Library, you should pull from the repo (https://github.com/the-mac/TheBoardLibrary.git) and make sure you only have one jar file in your libs folder.
 
 **For example, if you start with older jar files:**
 ```
