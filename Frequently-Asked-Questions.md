@@ -168,6 +168,6 @@ board.14.07.26.1.jar
 
 ## HOW DO I GET PAST MY EXCEPTION?
 
-**java.lang.IllegalArgumentException: Unknown URI content://us.the.mac.board.content.provider/content/move/update/* **
+**java.lang.IllegalArgumentException: Unknown URI content://us.the.mac.board.content.provider/content/move/update/**
 
 To fix this issue, see issue # 1, here: https://github.com/the-mac/TheBoardLibrary/issues/1
