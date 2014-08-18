@@ -146,12 +146,12 @@ http://the-mac.us/board/javadoc/us/the/mac/board/Board.Piece.html#setUpMoves().
 
 To get the latest changes from the Board Library, you should pull from the repo (https://github.com/the-mac/TheBoardLibrary.git) and make sure you only have one jar file in your libs folder.
 
-**For example, if you start with older jar files:**
+**For example, if you start with an older jar file:**
 ```
 board.14.07.19.2.jar	Update 14.07.19.2	29 days ago
 board.14.07.19.2.jar.properties	Update 14.07.19.2.2	29 days ago
 ```
-**And then, you pull and end up with a new jar file:**
+**And you then pull and end up with an additional jar file:**
 
 ```
 board.14.07.19.2.jar	Update 14.07.19.2	29 days ago
@@ -159,7 +159,7 @@ board.14.07.19.2.jar.properties	Update 14.07.19.2.2	29 days ago
 board.14.07.26.1.jar	Update 14.07.26.1	22 days ago
 ```
 
-**You should remove the old jar file then rename the properties file, and you will end up with the following files:**
+**You should remove the old jar file then rename the properties file, and you should end up with the following files (for whatever version of the library you update to i.e., board.14.MM.DD.#.jar & board.14.MM.DD.#.properties):**
 
 ```
 board.14.07.26.1.jar.properties
