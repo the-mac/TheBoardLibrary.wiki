@@ -180,6 +180,7 @@ protected void showMoves() {
 	invalidateSquares();
 }
 ```
+An example of how to extend your moves can be found here: https://github.com/the-mac/TheBoardLibrary/issues/2
 
 ## HOW DO I GET UPDATES?
 
