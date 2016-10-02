@@ -182,6 +182,22 @@ protected void showMoves() {
 ```
 An example of how to extend your moves can be found here: https://github.com/the-mac/TheBoardLibrary/issues/2
 
+### END THE GAME
+The following is an example of how to end the game:
+
+```
+	public void currentPieceMovement(Square sq) {
+
+		Piece piece = getSquareAt(x).piece;
+		if (piece instanceof EndGamePiece && ((EndGamePiece) piece).endingMove()) {
+			// GAME ENDS HERE ~ OPEN DIALOG OR EXIT ACTIVITY
+		}
+	}
+```
+
+
+**The next step to making a Piece is to add your Pieces to the board in XML.**
+
 ## HOW DO I GET UPDATES?
 
 To get the latest changes from the Board Library, you should pull from the repo (https://github.com/the-mac/TheBoardLibrary.git) and make sure you only have one jar file in your libs folder.
@@ -207,8 +223,13 @@ board.14.07.26.1.jar
 ```
 
 ## HOW DO I GET PAST MY EXCEPTION?
+If your exception is
+```
+java.lang.IllegalArgumentException: Unknown URI
 
-If your exception is _java.lang.IllegalArgumentException: Unknown URI content://us.the.mac.board.content.provider/content/move/update/_, then it seems that your application needs a provider (or database connection), so all you would do is add the following line to your AndroidManifest.xml file:
+content://us.the.mac.board.content.provider/content/move/update/_
+```
+then it seems that your application needs a provider (or database connection), so all you would do is add the following line to your AndroidManifest.xml file:
 ```
 <provider android:name="us.the.mac.board.BoardContent" android:authorities="us.the.mac.board.content.provider"/>
 ```
