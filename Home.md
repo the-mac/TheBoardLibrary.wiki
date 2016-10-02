@@ -182,7 +182,7 @@ protected void showMoves() {
 ```
 An example of how to extend your moves can be found here: https://github.com/the-mac/TheBoardLibrary/issues/2
 
-### ENDING THE GAME
+## ENDING THE GAME
 All Board subclasses will be aware of current piece movements, and the provided piece on that movement square. The state of that piece will also be available. That being said, the following is an example of how to end the game, if reaching a specific square ends your game, and/or the end of the game is based on the state of one piece:
 
 ```
