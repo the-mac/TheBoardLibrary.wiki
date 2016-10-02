@@ -199,7 +199,7 @@ public class ChessBoard extends Board {
 
 **If your game ends based on more than one piece, you can simply check the states of those pieces .**
 
-## HOW DO I GET UPDATES?
+## HOW DO I GET LIBRARY UPDATES?
 
 To get the latest changes from the Board Library, you should pull from the repo (https://github.com/the-mac/TheBoardLibrary.git) and make sure you only have one jar file in your libs folder.
 
