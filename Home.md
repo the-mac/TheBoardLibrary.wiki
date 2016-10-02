@@ -199,7 +199,7 @@ public class ChessBoard extends Board {
 }
 ```
 
-**If your game ends based on more than one piece you can simply check the states of those pieces .**
+**If your game ends based on more than one piece, you can simply check the states of those pieces .**
 
 ## HOW DO I GET UPDATES?
 
