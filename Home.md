@@ -190,7 +190,7 @@ Optionally, the Piece class can implement the Board.EndGamePiece interface, allo
 public class ChessBoard extends Board {
 	...
 	public void currentPieceMovement(Square sq) {
-
+		...
 		Piece piece = sq.piece;
 		if (piece instanceof EndGamePiece && ((EndGamePiece) piece).endingMove()) {
 			// GAME ENDS HERE ~ OPEN DIALOG OR EXIT ACTIVITY
