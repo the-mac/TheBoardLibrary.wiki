@@ -182,21 +182,22 @@ protected void showMoves() {
 ```
 An example of how to extend your moves can be found here: https://github.com/the-mac/TheBoardLibrary/issues/2
 
-### END THE GAME
-The following is an example of how to end the game:
+### ENDING THE GAME
+All Board subclasses will be aware of current piece movements, and the provided piece on that movement square. The state of that piece will also be available. That being said, the following is an example of how to end the game, if reaching a specific square ends your game, and/or the end of the game is based on the state of one piece:
 
 ```
+public class ChessBoard extends Board {
 	public void currentPieceMovement(Square sq) {
 
-		Piece piece = getSquareAt(x).piece;
+		Piece piece = sq.piece;
 		if (piece instanceof EndGamePiece && ((EndGamePiece) piece).endingMove()) {
 			// GAME ENDS HERE ~ OPEN DIALOG OR EXIT ACTIVITY
 		}
 	}
+}
 ```
 
-
-**The next step to making a Piece is to add your Pieces to the board in XML.**
+**If your game ends based on more than one piece you can simply check the states of those pieces .**
 
 ## HOW DO I GET UPDATES?
 
