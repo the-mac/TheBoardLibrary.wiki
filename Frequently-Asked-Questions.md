@@ -1,5 +1,3 @@
-# Welcome to TheBoardLibrary FAQ!
-
 ## HOW DO I GET STARTED?
 
 To get started with the Board Library, you should know how to (conceptually) make a piece and then add that piece to a board for game play.
