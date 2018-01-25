@@ -1,7 +1,8 @@
 ## HOW DO I GET STARTED?
 
-To get started with the Board Library, you should know how to (conceptually) make a piece and then add that piece to a board for game play.
+![ChessWars](https://lh5.ggpht.com/jXByrzsaDxRo23cinCcnGJv7jDBrJiaeSlJWGl5jYrKnBDFDEkQ7KnLffQW5OfO8D2A=h900)
 
+To get started with the Board Library, you should know how to (conceptually) make a piece and then add that piece to a board for game play.
 
 **The first step to making a Piece is to open a sample image of an existing Piece, and reuse the same size of that Piece for your own custom image.**
 
